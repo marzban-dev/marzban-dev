@@ -1,43 +1,65 @@
-# Mansour Marzban
-**Frontend Developer & Software Engineer**
-
-Building performant, pixel-perfect web applications with a solid foundation in software architecture and artificial intelligence. I focus on bridging the gap between complex system logic and seamless, engaging user interfaces.
-
----
-
-### 🚀 Tech Stack & Tools
-
-<p align="left">
-  <!-- Core -->
-  <img src="https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript&color=%23432004" height="35" />
-  <img src="https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript&color=%23052f4a" height="35" />
-  <img src="https://img.shields.io/badge/Node.js-black?style=for-the-badge&logo=nodedotjs&color=%23192e03" height="35" />
-  <br>
-  <!-- Frameworks -->
-  <img src="https://img.shields.io/badge/Vue.js-black?style=for-the-badge&logo=vuedotjs&color=%23032e15" height="35" />
-  <img src="https://img.shields.io/badge/Nuxt.js-black?style=for-the-badge&logo=nuxt&color=%23032e15" height="35" />
-  <img src="https://img.shields.io/badge/React-black?style=for-the-badge&logo=react&color=%23053345" height="35" />
-  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs&color=black" height="35" />
-  <br>
-  <!-- Styling, Animation & State -->
-  <img src="https://img.shields.io/badge/Tailwind_Css-black?style=for-the-badge&logo=tailwindcss&color=%23052f4a" height="35" />
-  <img src="https://img.shields.io/badge/GSAP-black?style=for-the-badge&logo=greensock&color=%23002c22" height="35" />
-  <img src="https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&color=%23162456" height="35" />
-  <img src="https://img.shields.io/badge/TanStack_Query-black?style=for-the-badge&logo=reactquery&color=%23461901" height="35" />
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Mansour Marzban — Frontend Developer & Software Engineer" width="100%">
 </p>
 
----
+<p align="center">
+  <sub>☝️ That header is a hand-written animated SVG. No libraries, no JavaScript, just CSS keyframes.</sub>
+</p>
 
-### 🔭 What I Do
+<br>
 
-- **Modern Architectures:** Structuring scalable, modular frontends (like complex shopping cart flows and dynamic routing) using Vue/Nuxt and React/Next.
-- **UI & Micro-interactions:** Designing high-performance web animations and managing custom vector graphics/SVGs to ensure every pixel matters.
-- **AI Integration:** Utilizing structured prompt engineering to optimize software architecture, streamline codebase refactoring, and accelerate workflows.
+### `$ cat about.ts`
 
----
+```ts
+const mansour = {
+  role: "Frontend Developer & Software Engineer",
+  stack: {
+    vue:   ["Vue 3", "Nuxt"],
+    react: ["React", "Next.js"],
+    core:  ["TypeScript", "JavaScript", "Node.js"],
+  },
+  motion:   ["GSAP", "Framer Motion", "hand-crafted SVG"],
+  data:     ["TanStack Query", "SSR / caching strategies"],
+  styling:  "Tailwind CSS",
+  learning: ["advanced TypeScript", "WCAG accessibility", "micro-frontends"],
+  motto:    "Readable over clever.",
+} satisfies Engineer;
+```
 
-### 📈 Development Philosophy 
+<br>
 
-* **Readable over Clever:** Code is read far more often than it is written.
-* **Performance as a Feature:** SSR optimization and efficient state management aren't afterthoughts; they are the foundation.
-* **Continuous Expansion:** Currently diving deeper into advanced TypeScript patterns, web accessibility (WCAG), and micro-frontend architectures.
+### `$ ls ./toolkit`
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,vue,nuxtjs,react,nextjs,nodejs,tailwind&perline=8" alt="TypeScript, JavaScript, Vue, Nuxt, React, Next.js, Node.js, Tailwind" />
+</p>
+
+<br>
+
+### `$ cat principles.md`
+
+| | Principle | In practice |
+|:-:|---|---|
+| 📖 | **Readable over clever** | Clear names, small composables and hooks, no magic. Code is read far more than it's written. |
+| ⚡ | **Performance is a feature** | SSR, caching and state shape are planned up front, not patched in later. |
+| 🎞️ | **Motion with purpose** | Animation explains state changes instead of decorating them, and always respects `prefers-reduced-motion`. |
+| 🧩 | **Architecture that scales** | Modular structure for complex flows like multi-step carts and dynamic routing. |
+
+<br>
+
+### `$ git log --oneline -1`
+
+```diff
++ currently leveling up: advanced TypeScript patterns · WCAG · micro-frontends
+```
+
+<!--
+### `$ ./contact.sh`
+<p>
+  <a href="PORTFOLIO_URL">Portfolio</a> ·
+  <a href="LINKEDIN_URL">LinkedIn</a> ·
+  <a href="mailto:EMAIL">Email</a>
+</p>
+-->
+
+<p align="right"><sub>Thanks for stopping by ✦</sub></p>
