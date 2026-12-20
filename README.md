@@ -6,65 +6,31 @@
 
 ### `$ cat about.ts`
 
-```ts
-const mansour = {
-  role: "Product Engineer",
-  focus: {
-    product: ["Product Management", "Product Strategy"],
-    design:  ["Product Design", "UI/UX"],
-    web:     ["Vue 3", "Nuxt"],
-    mobile:  ["React Native"],
-    ai:      "AI-assisted engineering, done responsibly",
-  },
-  strengths: ["turning ideas into shipped products", "frontend architecture", "design systems"],
-  learning:  ["advanced TypeScript", "WCAG accessibility", "micro-frontends"],
-  motto:     "Solve the right problem, then solve it well.",
-} satisfies Engineer;
-```
+<img src="./assets/about.svg" width="100%" alt="Mansour Marzban, Product Engineer. Focus: product management and strategy, product design and UI/UX, Vue 3 and Nuxt on the web, React Native on mobile, and responsible AI-assisted engineering. Motto: solve the right problem, then solve it well.">
 
-<br>
+<br><br>
 
 ### `$ cat workflow.md`
 
-```
-  problem ──▶️ user flows ──▶️ design ──▶️ build ──▶️ ship ──▶️ measure
-     ▲                                                        │
-     └────────────────────────── iterate ◀️────────────────────┘
-```
+<img src="./assets/workflow.svg" width="100%" alt="Workflow: problem, user flows, design, build, ship, measure, then iterate back to the problem.">
 
-<br>
+<br><br>
 
 ### `$ tree ./how-i-build`
 
-```
-how-i-build/
-├── product/          problem first: discovery, clear scope, priorities and success metrics
-├── design/           user flows → wireframes → UI → design system, validated before code
-├── architecture/     feature-based modules with clear boundaries between UI, logic and data
-├── patterns/         composables & hooks for reusable logic, typed contracts between layers
-├── cross-platform/   the same discipline on web (Nuxt) and mobile (React Native)
-├── ai/               structured prompting for exploration, refactors and reviews; I own every line that ships
-└── quality/          strict TypeScript, accessible by default, performance budgets from day one
-```
+<img src="./assets/stack.svg" width="100%" alt="How I build, in layers: product (discovery, scope, priorities, metrics), design (flows to design system), architecture (feature modules with clear boundaries), patterns (composables, hooks, typed contracts), platform (Vue and Nuxt on web, React Native on mobile), quality (strict TypeScript, accessibility, performance budgets). AI assists every layer.">
 
-<br>
+<br><br>
 
 ### `$ cat principles.md`
 
-| | Principle | In practice |
-|:-:|---|---|
-| 🎯 | **Product before pixels** | Every feature starts with *why* and *for whom*. Shipping the wrong thing fast is still wrong. |
-| 🤖 | **AI is a multiplier, not a substitute** | AI speeds up exploration and the routine work. Decisions, architecture and final review stay human. |
-| 📖 | **Readable over clever** | Clear names, small units, no magic. Code is read far more than it's written. |
-| 🧱 | **Structure before scale** | A clear structure on day one is cheaper than a rewrite on day one hundred. |
+<img src="./assets/principles.svg" width="100%" alt="Principles: Product before pixels. AI multiplies, humans decide. Readable over clever. Structure before scale.">
 
-<br>
+<br><br>
 
 ### `$ git log --oneline -1`
 
-```diff
-+ currently leveling up: advanced TypeScript patterns · WCAG · micro-frontends
-```
+<img src="./assets/learning.svg" width="100%" alt="Currently leveling up: frontend system design, design systems, product discovery.">
 
 <!--
 ### `$ ./contact.sh`
