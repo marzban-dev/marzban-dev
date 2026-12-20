@@ -40,5 +40,3 @@
   <a href="mailto:EMAIL">Email</a>
 </p>
 -->
-
-<p align="right"><sub>Thanks for stopping by ✦</sub></p>
