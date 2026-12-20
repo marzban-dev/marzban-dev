@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Mansour Marzban — Frontend Developer & Software Engineer" width="100%">
-</p>
-
-<p align="center">
-  <sub>☝️ That header is a hand-written animated SVG. No libraries, no JavaScript, just CSS keyframes.</sub>
+  <img src="./assets/terminal.svg" alt="Mansour Marzban — Product Engineer" width="100%">
 </p>
 
 <br>
@@ -12,27 +8,44 @@
 
 ```ts
 const mansour = {
-  role: "Frontend Developer & Software Engineer",
-  stack: {
-    vue:   ["Vue 3", "Nuxt"],
-    react: ["React", "Next.js"],
-    core:  ["TypeScript", "JavaScript", "Node.js"],
+  role: "Product Engineer",
+  focus: {
+    product: ["Product Management", "Product Strategy"],
+    design:  ["Product Design", "UI/UX"],
+    web:     ["Vue 3", "Nuxt"],
+    mobile:  ["React Native"],
+    ai:      "AI-assisted engineering, done responsibly",
   },
-  motion:   ["GSAP", "Framer Motion", "hand-crafted SVG"],
-  data:     ["TanStack Query", "SSR / caching strategies"],
-  styling:  "Tailwind CSS",
-  learning: ["advanced TypeScript", "WCAG accessibility", "micro-frontends"],
-  motto:    "Readable over clever.",
+  strengths: ["turning ideas into shipped products", "frontend architecture", "design systems"],
+  learning:  ["advanced TypeScript", "WCAG accessibility", "micro-frontends"],
+  motto:     "Solve the right problem, then solve it well.",
 } satisfies Engineer;
 ```
 
 <br>
 
-### `$ ls ./toolkit`
+### `$ cat workflow.md`
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,vue,nuxtjs,react,nextjs,nodejs,tailwind&perline=8" alt="TypeScript, JavaScript, Vue, Nuxt, React, Next.js, Node.js, Tailwind" />
-</p>
+```
+  problem ──▶️ user flows ──▶️ design ──▶️ build ──▶️ ship ──▶️ measure
+     ▲                                                        │
+     └────────────────────────── iterate ◀️────────────────────┘
+```
+
+<br>
+
+### `$ tree ./how-i-build`
+
+```
+how-i-build/
+├── product/          problem first: discovery, clear scope, priorities and success metrics
+├── design/           user flows → wireframes → UI → design system, validated before code
+├── architecture/     feature-based modules with clear boundaries between UI, logic and data
+├── patterns/         composables & hooks for reusable logic, typed contracts between layers
+├── cross-platform/   the same discipline on web (Nuxt) and mobile (React Native)
+├── ai/               structured prompting for exploration, refactors and reviews; I own every line that ships
+└── quality/          strict TypeScript, accessible by default, performance budgets from day one
+```
 
 <br>
 
@@ -40,10 +53,10 @@ const mansour = {
 
 | | Principle | In practice |
 |:-:|---|---|
-| 📖 | **Readable over clever** | Clear names, small composables and hooks, no magic. Code is read far more than it's written. |
-| ⚡ | **Performance is a feature** | SSR, caching and state shape are planned up front, not patched in later. |
-| 🎞️ | **Motion with purpose** | Animation explains state changes instead of decorating them, and always respects `prefers-reduced-motion`. |
-| 🧩 | **Architecture that scales** | Modular structure for complex flows like multi-step carts and dynamic routing. |
+| 🎯 | **Product before pixels** | Every feature starts with *why* and *for whom*. Shipping the wrong thing fast is still wrong. |
+| 🤖 | **AI is a multiplier, not a substitute** | AI speeds up exploration and the routine work. Decisions, architecture and final review stay human. |
+| 📖 | **Readable over clever** | Clear names, small units, no magic. Code is read far more than it's written. |
+| 🧱 | **Structure before scale** | A clear structure on day one is cheaper than a rewrite on day one hundred. |
 
 <br>
 
