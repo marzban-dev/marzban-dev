@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 90" width="900" height="90" role="img" aria-label="Currently leveling up">
+  <defs>
+    <clipPath id="bg"><rect x="1" y="1" width="898" height="88" rx="12"/></clipPath>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .ping  { transform-box: fill-box; transform-origin: center; animation: ping 1.8s ease-out infinite; }
+    .chip  { opacity: 0; animation: up .5s cubic-bezier(.2,.8,.2,1) both; }
+    .sweep { animation: sweep 5s ease-in-out 1s infinite; transform: translateX(-300px); }
+    @keyframes ping  { from { transform: scale(1); opacity: .6; } to { transform: scale(2.8); opacity: 0; } }
+    @keyframes up    { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes sweep { 0% { transform: translateX(-300px); } 40%, 100% { transform: translateX(1200px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .ping, .sweep { animation: none; opacity: 0; }
+      .chip { animation: none; opacity: 1; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="88" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <circle class="ping" cx="36" cy="45" r="5" fill="#3fb950"/>
+  <circle cx="36" cy="45" r="5" fill="#3fb950"/>
+  <text x="52" y="50" class="mono" style="font-size:14px" fill="#7d8590">currently leveling up</text>
+
+  <g class="chip" style="animation-delay:.30s">
+    <rect x="300" y="28" width="205" height="34" rx="17" fill="#161b22" stroke="#58a6ff" stroke-opacity=".6"/>
+    <text x="402.5" y="50" text-anchor="middle" class="sans" style="font-size:14px" fill="#e6edf3">Frontend System Design</text>
+  </g>
+  <g class="chip" style="animation-delay:.45s">
+    <rect x="520" y="28" width="145" height="34" rx="17" fill="#161b22" stroke="#d2a8ff" stroke-opacity=".6"/>
+    <text x="592.5" y="50" text-anchor="middle" class="sans" style="font-size:14px" fill="#e6edf3">Design Systems</text>
+  </g>
+  <g class="chip" style="animation-delay:.60s">
+    <rect x="680" y="28" width="168" height="34" rx="17" fill="#161b22" stroke="#ffa657" stroke-opacity=".6"/>
+    <text x="764" y="50" text-anchor="middle" class="sans" style="font-size:14px" fill="#e6edf3">Product Discovery</text>
+  </g>
+
+  <g clip-path="url(#bg)">
+    <rect class="sweep" x="0" y="0" width="260" height="90" fill="url(#shine)"/>
+  </g>
+</svg>
